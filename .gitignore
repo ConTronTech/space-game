@@ -1,0 +1,21 @@
+# Compiled binary
+space_game
+*.o
+*.d
+
+# Assets (too large for git)
+assets/
+
+# Save files
+saves/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
